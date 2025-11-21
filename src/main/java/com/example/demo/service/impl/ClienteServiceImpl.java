@@ -61,10 +61,11 @@ public class ClienteServiceImpl implements ClienteService {
     @Transactional(readOnly = true)
     public ClienteResponseDTO obtenerPorId(Long id) {
         log.info("Buscando cliente con id: {}", id);
-        
         Cliente cliente = repository.findById(id)
-                .orElseThrow(() -> new ClienteNotFoundException(id));
-        
+            .orElseThrow(() -> new ClienteNotFoundException(id));
+        if (cliente.getActivo() == null || !cliente.getActivo()) {
+            throw new ClienteNotFoundException(id);
+        }
         return mapper.toResponseDTO(cliente);
     }
 

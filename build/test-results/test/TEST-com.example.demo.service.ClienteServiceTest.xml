@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.demo.service.ClienteServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-21T17:29:30" hostname="BUIO016470704UL" time="0.512">
+  <properties/>
+  <testcase name="Debe crear cliente cuando datos son válidos" classname="com.example.demo.service.ClienteServiceTest" time="0.49"/>
+  <testcase name="Debe eliminar cliente existente" classname="com.example.demo.service.ClienteServiceTest" time="0.007"/>
+  <testcase name="Debe lanzar excepción cuando cliente no existe" classname="com.example.demo.service.ClienteServiceTest" time="0.007"/>
+  <system-out><![CDATA[2025-11-21 12:29:30 - Creando cliente con nombre: Juan Pérez
+2025-11-21 12:29:30 - Cliente creado exitosamente con id: 1
+2025-11-21 12:29:30 - Eliminando cliente con id: 1
+2025-11-21 12:29:30 - Cliente eliminado (desactivado) exitosamente con id: 1
+2025-11-21 12:29:30 - Buscando cliente con id: 99
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

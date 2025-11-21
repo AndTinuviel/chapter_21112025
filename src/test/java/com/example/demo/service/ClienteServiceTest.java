@@ -18,7 +18,9 @@ import java.util.Optional;
  
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.Mockito.*; 
+import static org.mockito.Mockito.*;
+
+import java.time.LocalDateTime;
  
 @ExtendWith(MockitoExtension.class)  // ← Habilita Mockito 
 class ClienteServiceTest { 
@@ -65,7 +67,8 @@ class ClienteServiceTest {
             1L,  
             "Juan Pérez",  
             "juan@test.com",  
-            "0999999999",  
+            "0999999999",
+            LocalDateTime.now(),
             true 
         ); 
 
@@ -117,7 +120,7 @@ class ClienteServiceTest {
         // Verificar que se lanza la excepción esperada 
         ClienteNotFoundException exception = assertThrows( 
             ClienteNotFoundException.class, 
-            () -> service.buscarPorId(clienteId) 
+            () -> service.obtenerPorId(clienteId) 
         ); 
         
         // Verificar mensaje de la excepción 
@@ -151,7 +154,7 @@ class ClienteServiceTest {
         verify(repository).findById(clienteId); 
         
         // Verificar que se eliminó 
-        verify(repository).delete(cliente); 
+        verify(repository).save(cliente); 
     } 
 
 

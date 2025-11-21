@@ -46,21 +46,21 @@ class ClienteE2ETest {
             "0966666666" 
         ); 
         
-        Long clienteId = given()  // ← Inicia la petición 
-                .contentType(ContentType.JSON) 
-                .body(createRequest) 
-            .when()  // ← Ejecuta 
-                .post() 
-            .then()  // ← Verifica 
-                .statusCode(201) 
-                .body("nombre", equalTo("Ana Martínez")) 
-                .body("email", equalTo("ana@test.com")) 
-                .body("telefono", equalTo("0966666666")) 
-                .body("activo", equalTo(true)) 
-            .extract()  // ← Extrae datos 
-                .path("id"); 
-        
-        System.out.println("✅ Cliente creado con ID: " + clienteId); 
+        Number idNumber = given()  // ← Inicia la petición
+                .contentType(ContentType.JSON)
+                .body(createRequest)
+            .when()  // ← Ejecuta
+                .post()
+            .then()  // ← Verifica
+                .statusCode(201)
+                .body("nombre", equalTo("Ana Martínez"))
+                .body("email", equalTo("ana@test.com"))
+                .body("telefono", equalTo("0966666666"))
+                .body("activo", equalTo(true))
+            .extract()  // ← Extrae datos
+                .path("id");
+        Long clienteId = idNumber.longValue();
+        System.out.println("✅ Cliente creado con ID: " + clienteId);
         
         // ============================================ 
         // PASO 2: CONSULTAR CLIENTE CREADO (GET) 
