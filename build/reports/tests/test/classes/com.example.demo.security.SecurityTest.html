@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - SecurityTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>SecurityTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.example.demo.security.html">com.example.demo.security</a> &gt; SecurityTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">7</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">1.030s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+<li>
+<a href="#tab2">Standard error</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">testEmailValidation()</td>
+<td class="success">0.014s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testEmptyFieldsValidation()</td>
+<td class="success">0.013s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testFieldLengthValidation()</td>
+<td class="success">0.017s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testNullFieldsValidation()</td>
+<td class="success">0.943s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testSQLInjectionPrevention()</td>
+<td class="success">0.009s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testSpecialCharactersValidation()</td>
+<td class="success">0.024s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">testXSSPrevention()</td>
+<td class="success">0.010s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>11:52:10.096 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.security.SecurityTest]: SecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:52:10.244 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.security.SecurityTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-11-28 11:52:10 - Starting SecurityTest using Java 21.0.2 with PID 34920 (started by angutier in C:\Users\angutier\transporte\git\chapter_21112025)
+2025-11-28 11:52:10 - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-28 11:52:10 - No active profile set, falling back to 1 default profile: &quot;default&quot;
+2025-11-28 11:52:11 - Refreshing org.springframework.web.context.support.GenericWebApplicationContext@6ae7deac
+2025-11-28 11:52:11 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-28 11:52:12 - Finished Spring Data repository scanning in 81 ms. Found 1 JPA repository interface.
+2025-11-28 11:52:12 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-28 11:52:12 - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-28 11:52:12 - HHH000026: Second-level cache disabled
+2025-11-28 11:52:13 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-28 11:52:13 - HikariPool-1 - Starting...
+2025-11-28 11:52:13 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:clientesdb user=SA
+2025-11-28 11:52:13 - HikariPool-1 - Start completed.
+2025-11-28 11:52:13 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-28 11:52:14 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-28 11:52:14 - 
+    drop table if exists clientes cascade 
+Hibernate: 
+    drop table if exists clientes cascade 
+2025-11-28 11:52:14 - 
+    create table clientes (
+        activo boolean,
+        fecha_registro timestamp(6) not null,
+        id bigint generated by default as identity,
+        telefono varchar(15),
+        nombre varchar(100) not null unique,
+        email varchar(255) unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table clientes (
+        activo boolean,
+        fecha_registro timestamp(6) not null,
+        id bigint generated by default as identity,
+        telefono varchar(15),
+        nombre varchar(100) not null unique,
+        email varchar(255) unique,
+        primary key (id)
+    )
+2025-11-28 11:52:14 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-28 11:52:15 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-28 11:52:15 - 9 mappings in 'requestMappingHandlerMapping'
+2025-11-28 11:52:15 - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-11-28 11:52:15 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-11-28 11:52:16 - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-11-28 11:52:16 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:clientesdb'
+2025-11-28 11:52:16 - Initializing Spring TestDispatcherServlet ''
+2025-11-28 11:52:16 - Initializing Servlet ''
+2025-11-28 11:52:16 - Completed initialization in 1 ms
+2025-11-28 11:52:16 - Started SecurityTest in 5.946 seconds (process running for 7.588)
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: Null Fields Validation
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=null, email=null, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [null]; codes [NotBlank.clienteRequestDTO.nombre,NotBlank.nombre,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre]]; default message [El nombre no puede estar vacío]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.331794200, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [null]; codes [NotBlank.clienteRequestDTO.nombre,NotBlank.nombre,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre]]; default message [El nombre no puede estar vacío]] ]
+✅ Null validation: Sistema rechaza campos null correctamente
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: Special Characters Validation
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=Test&lt;script&gt;alert('XSS')&lt;/script&gt;, email=test@test.com, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [Test&lt;script&gt;alert('XSS')&lt;/script&gt;]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.400127300, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [Test&lt;script&gt;alert('XSS')&lt;/script&gt;]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] ]
+✅ Special chars validation: Caracteres peligrosos rechazados correctamente
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: SQL Injection Protection
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre='; DROP TABLE clientes; --, email=hacker@test.com, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value ['; DROP TABLE clientes; --]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.412150100, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value ['; DROP TABLE clientes; --]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] ]
+✅ SQL Injection prevención: BLOQUEADO por validación     @Pattern
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: Email Validation
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=Test User, email=invalid-email-format, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO) with 2 errors: [Field error in object 'clienteRequestDTO' on field 'email': rejected value [invalid-email-format]; codes [Email.clienteRequestDTO.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@2914f916,.*]; default message [Email debe ser válido]] [Field error in object 'clienteRequestDTO' on field 'email': rejected value [invalid-email-format]; codes [Pattern.clienteRequestDTO.email,Pattern.email,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,6}$]; default message [El email debe tener un formato válido]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.427893400, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO) with 2 errors: [Field error in object 'clienteRequestDTO' on field 'email': rejected value [invalid-email-format]; codes [Email.clienteRequestDTO.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@2914f916,.*]; default message [Email debe ser válido]] [Field error in object 'clienteRequestDTO' on field 'email': rejected value [invalid-email-format]; codes [Pattern.clienteRequestDTO.email,Pattern.email,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,6}$]; default message [El email debe tener un formato válido]] ]
+✅ Email validation: Sistema valida formato correctamente
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: Empty Fields Validation
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=, email=valid@test.com, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO) with 3 errors: [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [Size.clienteRequestDTO.nombre,Size.nombre,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],100,2]; default message [El nombre debe tener entre 2 y 100 caracteres]] [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [NotBlank.clienteRequestDTO.nombre,NotBlank.nombre,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre]]; default message [El nombre no puede estar vacío]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.440538300, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO) with 3 errors: [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [Size.clienteRequestDTO.nombre,Size.nombre,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],100,2]; default message [El nombre debe tener entre 2 y 100 caracteres]] [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value []; codes [NotBlank.clienteRequestDTO.nombre,NotBlank.nombre,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre]]; default message [El nombre no puede estar vacío]] ]
+✅ Empty fields validation: Sistema rechaza campos vacíos correctamente
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: XSS Protection
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=&lt;script&gt;alert('XSS')&lt;/script&gt;, email=xss@test.com, telefono=null)]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [&lt;script&gt;alert('XSS')&lt;/script&gt;]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.452682900, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [&lt;script&gt;alert('XSS')&lt;/script&gt;]; codes [Pattern.clienteRequestDTO.nombre,Pattern.nombre,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],[Ljakarta.validation.constraints.Pattern$Flag;@387bbd7a,^[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+$]; default message [El nombre solo puede contener letras y espacios]] ]
+✅ XSS Prevention: BLOQUEADO por validación @Pattern
+
+&#x1f512; INICIANDO PRUEBA DE SEGURIDAD
+&#x1f6e1; Test: Field Length Validation
+2025-11-28 11:52:17 - Mapped to com.example.demo.controller.ClienteController#crear(ClienteRequestDTO)
+2025-11-28 11:52:17 - Read &quot;application/json;charset=UTF-8&quot; to [ClienteRequestDTO(nombre=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (truncated)...]
+2025-11-28 11:52:17 - Using @ExceptionHandler com.example.demo.exception.GlobalExceptionHandler#handleValidationExceptions(MethodArgumentNotValidException, HttpServletRequest)
+2025-11-28 11:52:17 - Error de validación: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]; codes [Size.clienteRequestDTO.nombre,Size.nombre,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],100,2]; default message [El nombre debe tener entre 2 y 100 caracteres]] 
+2025-11-28 11:52:17 - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-11-28 11:52:17 - Writing [ErrorResponse(timestamp=2025-11-28T11:52:17.466405600, status=400, error=Validation Error, message=E (truncated)...]
+2025-11-28 11:52:17 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.example.demo.model.dto.ClienteResponseDTO&gt; com.example.demo.controller.ClienteController.crear(com.example.demo.model.dto.ClienteRequestDTO): [Field error in object 'clienteRequestDTO' on field 'nombre': rejected value [AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]; codes [Size.clienteRequestDTO.nombre,Size.nombre,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clienteRequestDTO.nombre,nombre]; arguments []; default message [nombre],100,2]; default message [El nombre debe tener entre 2 y 100 caracteres]] ]
+✅ Field length validation: Longitud excesiva rechazada correctamente
+</pre>
+</span>
+</div>
+<div id="tab2" class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>WARNING: A Java agent has been loaded dynamically (C:\Users\angutier\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.10\90ed94ac044ea8953b224304c762316e91fd6b31\byte-buddy-agent-1.14.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.7</a> at 28 nov 2025 11:52:17</p>
+</div>
+</div>
+</body>
+</html>
